@@ -52,7 +52,7 @@ let package = Package(
       name: "BigoAdapter",
       url:
         "https://dl.google.com/googleadmobadssdk/mediation/ios/bigo/BigoAdapter-6.2.0.1.zip",
-      checksum: "f400517d32660d3416d1f93b511cd36f0ee7383df51ad2271108271bf8955a70"
+      checksum: "70a025160e048ed3bd745888957aa41ad583d33f5651807eb0bba007613e3c1e"
     ),
   ]
 )
