@@ -51,7 +51,7 @@ let package = Package(
     .binaryTarget(
       name: "BigoAdapter",
       url:
-        "https://dl.google.com/googleadmobadssdk/mediation/ios/bigo/BigoAdapter-6.2.0.0.zip",
+        "https://dl.google.com/googleadmobadssdk/mediation/ios/bigo/BigoAdapter-6.2.0.1.zip",
       checksum: "f400517d32660d3416d1f93b511cd36f0ee7383df51ad2271108271bf8955a70"
     ),
   ]
